@@ -9,7 +9,9 @@ category revenue and daily session traffic.
 - Supabase
 
 ## Dataset
-- Source: Kaggle, retail_user_behavior_100k
+- Source: [Kaggle - eCommerce behavior data from multi-category store](https://www.kaggle.com/datasets/mkechinov/ecommerce-behavior-data-from-multi-category-store)
+- Original data source: REES46 Marketing Platform
+- Dataset used: A 100,000-row subset of the original event data.
 - Records: 108,584 events
 - Sessions: 18,000
 - Period: January 1 – May 1, 2026
